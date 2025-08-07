@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doctor Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>👩‍⚕️ Doctor Dashboard</h1>
+    <div id="dashboardContent">
+      <!-- Dynamic doctor info will be shown here -->
+    </div>
+    <br>
+    <a href="index.html"><button>🏠 Home</button></a>
+    <a href="list.html"><button>👨‍⚕️ View All Doctors</button></a>
+  </div>
+
+  <script>
+    // Load doctor data from localStorage (saved during registration)
+    const doctor = JSON.parse(localStorage.getItem("registeredDoctor"));
+
+    if (doctor) {
+      document.getElementById("dashboardContent").innerHTML = `
+        <h2>Welcome, Dr. ${doctor.Name}!</h2>
+        <p><strong>Email:</strong> ${doctor.Email}</p>
+        <p><strong>Gender:</strong> ${doctor.Gender}</p>
+        <p><strong>Practicing Since:</strong> ${doctor.PracticingFromMonth}/${doctor.PracticingFromYear}</p>
+      `;
+    } else {
+      document.getElementById("dashboardContent").innerHTML = `
+        <p>No doctor data found. Please register first.</p>
+        <a href="index.html"><button>Register</button></a>
+      `;
+    }
+  </script>
+</body>
+</html>

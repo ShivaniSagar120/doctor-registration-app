@@ -1,0 +1,43 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doctor Registration</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Basic Details</h2>
+    <p class="subtitle">Feel free to fill your details</p>
+
+    <form id="registrationForm">
+      <label>Full Name</label>
+      <input type="text" id="name" required />
+
+      <label>Email ID</label>
+      <input type="email" id="email" required />
+
+      <label>Gender</label>
+      <div class="gender-btns">
+        <button type="button" class="gender-btn" data-value="M">Male</button>
+        <button type="button" class="gender-btn" data-value="F">Female</button>
+        <button type="button" class="gender-btn" data-value="O">Others</button>
+      </div>
+
+      <input type="hidden" id="gender" required />
+
+      <label>Practicing From</label>
+      <div class="practice-inputs">
+        <input type="number" id="month" placeholder="Month" required min="1" max="12"/>
+        <input type="number" id="year" placeholder="Year" required min="1950"/>
+      </div>
+
+      <button type="submit" class="submit-btn">→</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

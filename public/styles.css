@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-container {
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.practice-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.gender-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.gender-btn {
+  flex: 1;
+  margin: 5px;
+  padding: 10px;
+  border: 2px solid orange;
+  background-color: white;
+  border-radius: 20px;
+  color: orange;
+  cursor: pointer;
+}
+
+.gender-btn.active {
+  background-color: orange;
+  color: white;
+}
+
+.submit-btn {
+  margin-top: 30px;
+  display: block;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(to right, #8465f5, #775ff0);
+  color: white;
+  font-size: 24px;
+  border: none;
+  margin-left: auto;
+  margin-right: auto;
+  cursor: pointer;
+}
